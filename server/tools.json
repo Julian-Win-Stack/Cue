@@ -1,0 +1,29 @@
+[
+  {
+    "taskId": "email_draft",
+    "taskName": "Email drafting",
+    "toolId": "claude",
+    "toolName": "Claude",
+    "toolUrl": "https://claude.ai/new",
+    "urlPattern": "claude.ai",
+    "promptTemplate": "Help me draft the email I'm writing in Gmail. Ask me for the recipient, the goal, and key points, then write a first draft — direct tone, under 150 words."
+  },
+  {
+    "taskId": "sheet_cleanup",
+    "taskName": "Spreadsheet cleanup",
+    "toolId": "claude",
+    "toolName": "Claude",
+    "toolUrl": "https://claude.ai/new",
+    "urlPattern": "claude.ai",
+    "promptTemplate": "I'm cleaning up a spreadsheet called \"{sheetName}\". I'll paste sample rows. Find inconsistencies (dates, casing, duplicates, split columns) and give me the exact formulas or steps to fix each one."
+  },
+  {
+    "taskId": "prospect_research",
+    "taskName": "Prospect research",
+    "toolId": "claude",
+    "toolName": "Claude",
+    "toolUrl": "https://claude.ai/new",
+    "urlPattern": "claude.ai",
+    "promptTemplate": "Research {name}. Pull recent company news, their role history, and one specific hook for outreach. Format as three bullets."
+  }
+]

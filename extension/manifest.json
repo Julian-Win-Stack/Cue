@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "Cue",
+  "version": "0.1.0",
+  "description": "Suggests your company's AI tool for the task you're doing — from tab metadata only, never page content.",
+  "permissions": ["tabs", "sidePanel", "notifications", "idle", "alarms"],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "side_panel": {
+    "default_path": "panel.html"
+  },
+  "action": {
+    "default_title": "Open Cue"
+  },
+  "icons": {
+    "128": "icons/icon128.png"
+  }
+}
